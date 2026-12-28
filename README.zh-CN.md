@@ -14,7 +14,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 当前源码版本 | `0.21.0` |
 | 注册表发布 | 未发布 |
 | 发布状态 | source-only; source tag cobol/v0.21.0 (pushed; SPEC_VERSION 0.4.0) |
-| 规范源码标签 | [`cobol/v0.21.0`](https://github.com/axisvela/praxo-core/tree/cobol/v0.21.0) |
+| 规范源码标签 | `cobol/v0.21.0`（暂存，尚未创建） |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/cobol/) / [English](https://axisvela.github.io/praxo-core/languages/cobol/) |

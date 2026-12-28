@@ -12,7 +12,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Current version | `0.21.0` |
 | Registry publication | not published |
 | Publication status | source-only; source tag cobol/v0.21.0 (pushed; SPEC_VERSION 0.4.0) |
-| Canonical source tag | [`cobol/v0.21.0`](https://github.com/axisvela/praxo-core/tree/cobol/v0.21.0) |
+| Canonical source tag | `cobol/v0.21.0` (staged, not created) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.4.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/cobol/ |
