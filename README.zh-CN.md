@@ -36,7 +36,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | MCP client | native (transport seam) | `praxo-mcp`; caller supplies a transport program |
 | Harmovela sink | native (transport seam) | `praxo-harmovela`; caller supplies a transport program |
 | OpenTelemetry sink | native (transport seam) | `praxo-otel` and `praxo-otel-metrics`; caller supplies an OTLP/HTTP transport program |
-| Subagent delegation | native (synchronous seam) | `praxo-delegation`; synchronous runner callback; no asynchronous manager |
+| Subagent delegation | native (governed) | `praxo-contract04-delegation`, `praxo-contract04-dlg-agent` (serial `0.4.0` binding, not in active `0.5.0` claim) |
 | Retriever | native | `praxo-retriever`; callback seam over query and limit |
 
 ## 示例与教程

@@ -26,7 +26,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 - MCP client: native (transport seam)
 - Harmovela sink: native (transport seam)
 - OpenTelemetry sink: native (transport seam)
-- Subagent delegation: native (synchronous seam)
+- Subagent delegation: native (governed)
 - Retriever: native
 
 ## Quick start
@@ -43,7 +43,7 @@ No published package is available. Follow the source build instructions in [`lan
 | MCP client | native (transport seam) | `praxo-mcp`; caller supplies a transport program |
 | Harmovela sink | native (transport seam) | `praxo-harmovela`; caller supplies a transport program |
 | OpenTelemetry sink | native (transport seam) | `praxo-otel` and `praxo-otel-metrics`; caller supplies an OTLP/HTTP transport program |
-| Subagent delegation | native (synchronous seam) | `praxo-delegation`; synchronous runner callback; no asynchronous manager |
+| Subagent delegation | native (governed) | `praxo-contract04-delegation`, `praxo-contract04-dlg-agent` (serial `0.4.0` binding, not in active `0.5.0` claim) |
 | Retriever | native | `praxo-retriever`; callback seam over query and limit |
 
 ## Examples
